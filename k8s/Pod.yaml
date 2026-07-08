@@ -6,5 +6,8 @@ metadata:
     app: flask
 spec:
   containers:
-    - name: webapp-pod1
+    - name: webapp-pod
+
+
+    1
       image: webapp:latest
