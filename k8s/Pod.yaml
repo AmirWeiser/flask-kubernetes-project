@@ -7,7 +7,4 @@ metadata:
 spec:
   containers:
     - name: webapp-pod
-
-
-    1
       image: webapp:latest
