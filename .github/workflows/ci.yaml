@@ -46,4 +46,5 @@ jobs:
         with: 
           context: .
           push: true
-          tags: ${{ env.REGISTRY }}/${{ env.IMAGE_OWNER }}:${{ github.sha }}
+          tags: ${{ env.REGISTRY }}/${{ env.IMAGE_OWNER }}/flask-kubernetes-project:${{ github.sha }}
+
